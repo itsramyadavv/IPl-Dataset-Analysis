@@ -2,7 +2,6 @@
 
 A comprehensive exploratory data analysis of Indian Premier League (IPL) cricket data, covering team performance, player statistics, venue analysis, and match dynamics.
 
----
 
 ## 📋 Project Overview
 
@@ -15,11 +14,10 @@ This project provides an in-depth analysis of IPL cricket data spanning multiple
 - ✅ Explore over-by-over trends and match strategies
 - ✅ Provide actionable insights for teams and stakeholders
 
----
 
 ## 📁 Project Structure
 
-```
+
 IPL data Analysis/
 ├── data_Set/
 │   ├── matches.csv          # Match-level data (teams, venues, results, etc.)
@@ -27,9 +25,8 @@ IPL data Analysis/
 ├── Eda_Analysis/
 │   └── eda.ipynb            # Main analysis notebook with visualizations
 └── README.md                # This file
-```
 
----
+
 
 ## 📊 Dataset Description
 
@@ -73,8 +70,7 @@ Contains ball-by-ball information:
 
 The analysis includes comprehensive data cleaning:
 
-| Issue | Solution |
-|-------|----------|
+| Issue | Solution
 | Team name inconsistency | Standardized "Rising Pune Supergiants" → "Rising Pune Supergiant" |
 | Royal Challengers naming | Standardized "Royal Challengers Bengaluru" → "Royal Challengers Bangalore" |
 | Missing city values | Filled 8 null values with "Unknown" |
@@ -119,7 +115,6 @@ The analysis includes comprehensive data cleaning:
 - Extra runs trend
 - Power-play vs middle vs death over analysis
 
----
 
 ## 📊 Key Findings
 
@@ -228,8 +223,7 @@ All visualizations are **color-coded** with randomly generated palettes for clar
 
 ## 🔍 Statistical Summary
 
-| Metric | Value |
-|--------|-------|
+| Metric | Value 
 | Total Deliveries | 260,920 |
 | Total Matches | 700+ |
 | Teams Analyzed | 8-10 |
@@ -237,7 +231,6 @@ All visualizations are **color-coded** with randomly generated palettes for clar
 | Fielding Events | ~9,400 (with fielder) |
 | Null Fielders | 251,566 (no fielding action) |
 
----
 
 ## 📝 Data Quality Notes
 
@@ -263,15 +256,13 @@ This analysis can be extended with:
 ## 📚 Libraries & Tools Used
 
 | Tool | Purpose |
-|------|---------|
+
 | **Python 3** | Programming language |
 | **Pandas** | Data manipulation and analysis |
 | **NumPy** | Numerical computations |
 | **Matplotlib** | Data visualization |
 | **Seaborn** | Statistical visualizations |
 | **Jupyter Notebook** | Interactive analysis environment |
-
----
 
 ## 📄 Report Format
 
